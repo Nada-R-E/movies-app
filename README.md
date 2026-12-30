@@ -1,4 +1,4 @@
-# 🎬 C18 Movies App
+# 🎬 Movies App
 
 A Flutter movie discovery app for browsing, searching, and saving movies. Explore titles by genre, open movie details, and keep a personal watch list and viewing history.
 
@@ -82,4 +82,5 @@ lib/
 ├── viewmodels/   # Cubits and screen state
 └── widgets/      # Shared UI components
 ```
+
 
