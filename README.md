@@ -6,7 +6,7 @@ A Flutter movie discovery app for browsing, searching, and saving movies. Explor
 
 ## 🎥 Demo
 
-[Watch the app demo](assets/demo/demo.mp4)
+[Watch or download the app demo](https://raw.githubusercontent.com/Nada-R-E/movies-app/main/assets/demo/demo.mp4)
 
 ---
 
@@ -82,5 +82,6 @@ lib/
 ├── viewmodels/   # Cubits and screen state
 └── widgets/      # Shared UI components
 ```
+
 
 
